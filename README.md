@@ -2,7 +2,7 @@
 
 An n8n workflow that watches a Google Forms response sheet and sends each new lead a personalized email, depending on the marketing service they selected.
 
-[![n8n workflow](https://github.com/KaryneMiranda/n8n_FluxoDeEmailComFormulario/blob/08f2a63d4d290430371f677db51aceb75a0a5887/Workflow_n8n%20-%20Hastag%20Formul%C3%A1rio.png)
+![n8n workflow](https://github.com/KaryneMiranda/n8n_FluxoDeEmailComFormulario/blob/08f2a63d4d290430371f677db51aceb75a0a5887/Workflow_n8n%20-%20Hastag%20Formul%C3%A1rio.png)
 ## What it does
 
 1. **Detects** every new row added to the Google Sheet that collects the form responses.
